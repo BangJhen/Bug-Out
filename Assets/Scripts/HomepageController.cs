@@ -18,7 +18,6 @@ public class HomepageController : MonoBehaviour
     
     void Start()
     {
-        Debug.Log("[HomepageController] Homepage loaded");
         
         // Setup button listeners
         if (playButton != null)
@@ -42,17 +41,20 @@ public class HomepageController : MonoBehaviour
     
     void OnPlayClicked()
     {
-        Debug.Log("[HomepageController] Play button clicked");
         
         if (SceneNavigationManager.Instance != null)
         {
-            SceneNavigationManager.Instance.LoadLevelSelection();
+            // Load AR game scene directly (SampleScene)
+            SceneNavigationManager.Instance.LoadARGame();
+        }
+        else
+        {
+            Debug.LogError("[HomepageController] SceneNavigationManager not found!");
         }
     }
     
     void OnTutorialClicked()
     {
-        Debug.Log("[HomepageController] Tutorial button clicked");
         
         if (SceneNavigationManager.Instance != null)
         {
@@ -62,7 +64,6 @@ public class HomepageController : MonoBehaviour
     
     void OnSettingsClicked()
     {
-        Debug.Log("[HomepageController] Settings button clicked");
         
         if (SceneNavigationManager.Instance != null)
         {
@@ -72,7 +73,6 @@ public class HomepageController : MonoBehaviour
     
     void OnExitClicked()
     {
-        Debug.Log("[HomepageController] Exit button clicked");
         
         if (SceneNavigationManager.Instance != null)
         {

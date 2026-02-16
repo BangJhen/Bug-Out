@@ -186,6 +186,15 @@ public class SceneNavigationManager : MonoBehaviour
         LoadScene(gameScene);
     }
     
+    /// <summary>
+    /// Load AR game scene (SampleScene) - alias untuk LoadGameScene
+    /// </summary>
+    
+    public void LoadARGame()
+    {
+        LoadScene(gameScene);
+    }
+    
     public void LoadVictoryScreen()
     {
         LoadScene(victoryScene);
@@ -203,7 +212,6 @@ public class SceneNavigationManager : MonoBehaviour
     
     public void QuitApplication()
     {
-        Debug.Log("[SceneNavigationManager] Quitting application...");
         
         #if UNITY_EDITOR
         UnityEditor.EditorApplication.isPlaying = false;

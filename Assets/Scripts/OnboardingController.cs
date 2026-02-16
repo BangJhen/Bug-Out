@@ -24,8 +24,6 @@ public class OnboardingController : MonoBehaviour
     
     void Start()
     {
-        Debug.Log("[OnboardingController] Onboarding started");
-        
         // Setup button listeners
         if (nextButton != null)
             nextButton.onClick.AddListener(NextSlide);
@@ -70,8 +68,6 @@ public class OnboardingController : MonoBehaviour
         
         // Update page indicator
         UpdatePageIndicator();
-        
-        Debug.Log($"[OnboardingController] Showing slide {index + 1}/{slides.Length}");
     }
     
     /// <summary>
@@ -151,15 +147,21 @@ public class OnboardingController : MonoBehaviour
     }
     
     /// <summary>
-    /// Skip onboarding dan go to level selection
+    /// Skip onboarding dan go to AR game
     /// </summary>
     public void SkipOnboarding()
     {
-        Debug.Log("[OnboardingController] Skipping onboarding");
+        // Mark onboarding as skipped
+        PlayerPrefs.SetInt("OnboardingCompleted", 1);
+        PlayerPrefs.Save();
         
         if (SceneNavigationManager.Instance != null)
         {
-            SceneNavigationManager.Instance.LoadLevelSelection();
+            SceneNavigationManager.Instance.LoadARGame();
+        }
+        else
+        {
+            Debug.LogError("[OnboardingController] SceneNavigationManager not found!");
         }
     }
     
@@ -168,15 +170,17 @@ public class OnboardingController : MonoBehaviour
     /// </summary>
     public void StartGame()
     {
-        Debug.Log("[OnboardingController] Starting game");
-        
         // Mark onboarding as completed
         PlayerPrefs.SetInt("OnboardingCompleted", 1);
         PlayerPrefs.Save();
         
         if (SceneNavigationManager.Instance != null)
         {
-            SceneNavigationManager.Instance.LoadLevelSelection();
+            SceneNavigationManager.Instance.LoadARGame();
+        }
+        else
+        {
+            Debug.LogError("[OnboardingController] SceneNavigationManager not found!");
         }
     }
 }

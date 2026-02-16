@@ -26,7 +26,6 @@ public class SplashScreenController : MonoBehaviour
     
     void Start()
     {
-        Debug.Log("[SplashScreenController] Splash screen started");
         
         // Start auto-transition coroutine
         StartCoroutine(AutoTransitionToHomepage());
