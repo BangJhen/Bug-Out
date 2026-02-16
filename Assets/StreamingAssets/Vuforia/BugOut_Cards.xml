@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="404error-card" size="0.005700 0.007655" />
+    <ImageTarget name="function-card" size="0.005700 0.007824" />
+    <ImageTarget name="if_wall-card" size="0.005700 0.007797" />
+    <ImageTarget name="swap-card" size="0.005700 0.007838" />
+    <ImageTarget name="jump-card" size="0.005700 0.007910" />
+    <ImageTarget name="lag-card" size="0.005700 0.007881" />
+    <ImageTarget name="left-card" size="0.005700 0.007680" />
+    <ImageTarget name="loop2x-card" size="0.005700 0.007773" />
+    <ImageTarget name="move-card" size="0.005700 0.008053" />
+    <ImageTarget name="right-card" size="0.005700 0.007947" />
+  </Tracking>
+</QCARConfig>

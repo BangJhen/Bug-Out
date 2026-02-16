@@ -1,0 +1,1696 @@
+BUG OUT!: INOVASI MEDIA PEMBELAJARAN LOGIKA
+PEMROGRAMAN BERBASIS AUGMENTED REALITY (AR) DAN
+GAMIFIKASI GUNA MENDUKUNG PEMERATAAN LITERASI
+DIGITAL ANAK INDONESIA
+
+DISUSUN OLEH:
+TIM SIAPA ?
+KETUA:
+MUHAMMAD DZAKI ; 103052430017;
+muhammaddzaki224@gmail.com
+ANGGOTA:
+RUTH IRENE CARISTHA SIHOMBING ; 103052400045
+KHILFA FASYA NAJLA; 103052400012
+
+UNIVERSITAS TELKOM
+KOTA BANDUNG
+2025
+
+DAFTAR ISI
+DAFTAR ISI.................................................................................................................2
+BAB I PENDAHULUAN............................................................................................ 5
+1.1 Latar Belakang...................................................................................................5
+BAB II DESKRIPSI.................................................................................................... 6
+2.1 Deskripsi Nama dan Jenis Usaha.......................................................................6
+2.2 Tujuan Mulia......................................................................................................7
+2.3 Konsumen Potensial dan/atau Analisis Pasar.................................................... 8
+2.4 Produk dan/atau Layana.................................................................................. 12
+2.5 Inovasi dan Keunggulan.................................................................................. 15
+2.6 Sumber Daya................................................................................................... 16
+2.7 Pemasaran........................................................................................................ 18
+BAB III RENCANA KEGIATAN DAN PENGGUNAAN ANGGARAN............ 21
+3.1 Rencana Kegiatan............................................................................................ 21
+3.2 Rencana Penggunaan Anggaran...................................................................... 23
+3.3 Analisis Kelayakan Usaha (Financial Feasibility)...........................................26
+3.4 Manajemen Risiko dan Mitigasi...................................................................... 29
+3.5 Roadmap Pengembangan Produk atau Layanan..............................................30
+BAB IV PENUTUP....................................................................................................32
+4.1 Kesimpulan...................................................................................................... 32
+DAFTAR PUSTAKA................................................................................................. 32
+
+Executive Summary
+Indonesia berada di persimpangan kritis. Saat negara menargetkan pemenuhan
+9 juta talenta digital pada tahun 2030 , fondasi kompetensi siswa justru mengalami
+erosi. Data PISA 2022 mengungkap realitas pahit: skor literasi matematika siswa
+Indonesia terkoreksi ke angka 366, salah satu yang terendah dalam sejarah,
+mengindikasikan rapuhnya kemampuan berpikir komputasional (Computational
+Thinking) generasi penerus. Ironisnya, penurunan kualitas ini terjadi berdampingan
+dengan tingginya penetrasi gawai, di mana anak-anak menghabiskan rata-rata 4-6 jam
+per hari untuk passive screen time, memicu kecemasan orang tua akan dampak
+kognitif dan sosial.
+BUG OUT! hadir untuk memecahkan paradoks tersebut dengan pendekatan
+inovatif: "Tangible Coding". Kami mengembangkan media pembelajaran Hybrid
+Card Game pertama di Indonesia yang mengintegrasikan interaksi motorik permainan
+papan dengan visualisasi Augmented Reality (AR). BUG OUT! mentransformasi
+konsep pemrograman abstrak seperti algoritma, debugging, dan efisiensi memori
+menjadi pengalaman visual yang konkret, menyenangkan, dan inklusif. Produk ini
+dirancang sebagai solusi Unplugged yang tidak memerlukan laboratorium komputer
+mahal, sehingga dapat diakses oleh seluruh lapisan ekonomi.
+Menyasar Total Addressable Market (TAM) sebesar 24 juta siswa Sekolah Dasar,
+strategi penetrasi pasar kami berfokus pada segmen Urban Worried Parents (B2C)
+dan institusi pendidikan progresif (B2B). Dengan harga penetrasi Rp 150.000 hanya
+10% dari harga kompetitor global seperti Osmo Coding. BUG OUT! menawarkan
+Value Proposition yang tak tertandingi dalam aspek keterjangkauan (affordability)
+dan aksesibilitas teknologi.
+Model bisnis kami diproyeksikan mencetak Margin Laba Kotor sebesar ±43%
+pada fase awal, dengan potensi peningkatan hingga 60% melalui economies of scale
+di tahun kedua. Dengan titik impas (Break Even Point) yang tercapai hanya dalam
+penjualan 135 unit, BUG OUT! menawarkan profil risiko investasi yang rendah
+dengan dampak sosial yang tinggi dalam mendukung SDGs Poin 4 (Pendidikan
+Berkualitas). Kami tidak sekadar menjual mainan, kami sedang membangun
+infrastruktur literasi digital masa depan Indonesia.
+Kata Kunci: Augmented Reality, Board Game, Edutech, Gamifikasi, Literasi Digital.
+
+BAB I
+PENDAHULUAN
+1.1​Latar Belakang.
+Visi Indonesia Emas 2045 sangat bergantung pada kesiapan sumber daya
+manusia di sektor teknologi. Kementerian Komunikasi dan Informatika (Kominfo)
+menegaskan urgensi penciptaan 9 juta talenta digital baru hingga tahun 2030 untuk
+menopang ekonomi digital. Namun, ambisi makro ini bertabrakan dengan realitas
+kompetensi mikro di lapangan. Laporan Programme for International Student
+Assessment (PISA) 2022 menunjukkan bahwa kemampuan matematika dan logika
+siswa Indonesia yang merupakan core dari pemrograman masih mengalami stagnasi,
+bahkan penurunan skor akibat dampak pandemi. Hal ini mengindikasikan bahwa
+metode pengajaran konvensional belum berhasil membangun nalar komputasional
+sejak usia dini.
+Pendidikan teknologi, khususnya coding, selama ini terjebak dalam stigma
+eksklusivitas. Ketergantungan pada perangkat keras (PC/Laptop) berspesifikasi tinggi
+menciptakan tembok penghalang bagi mayoritas Sekolah Dasar di Indonesia yang
+belum memiliki fasilitas laboratorium komputer memadai. Jutaan anak kehilangan
+kesempatan emas untuk mempelajari logika pemrograman di usia tumbuh kembang
+(7-14 tahun) hanya karena kendala perangkat keras.
+Di sisi lain, terjadi fenomena anomali di tingkat rumah tangga. Data BPS 2024
+menunjukkan tingginya penetrasi gawai pada anak usia dini, namun penggunaannya
+didominasi oleh konsumsi konten pasif (passive screen time). Orang tua milenial kini
+menghadapi dilema besar: mereka menyadari pentingnya literasi digital, namun
+cemas terhadap ancaman kecanduan gawai yang dapat mendegradasi kemampuan
+sosial dan motorik anak.
+Pasar membutuhkan solusi jalan tengah (middle-ground solution), sebuah
+media edukasi yang mampu mengajarkan logika teknologi canggih tanpa
+menghilangkan aspek interaksi sosial fisik. BUG OUT! hadir untuk mengisi
+kekosongan ini dengan merekayasa ulang fungsi gawai dari sekadar alat hiburan pasif
+menjadi alat verifikasi logika aktif. Melalui pendekatan Augmented Reality, kami
+menjembatani kesenjangan infrastruktur sekolah sekaligus menjawab kecemasan
+orang tua, menjadikan literasi digital inklusif dan terjangkau bagi seluruh anak
+Indonesia.
+
+BAB II
+DESKRIPSI
+2.1​Deskripsi Nama dan Jenis Usaha.
+
+BUG OUT! adalah sebuah usaha rintisan (startup) inovatif yang bergerak di
+sektor Industri Kreatif, khususnya pada subsektor permainan edukasi berbasis
+teknologi (Edutech Game Hybrid). Kami berfokus pada pengembangan media
+pembelajaran logika pemrograman (coding) yang ditujukan untuk anak usia 7–14
+tahun. Produk utama kami memadukan interaksi permainan fisik (board game dan
+kartu) dengan kecanggihan teknologi Augmented Reality (AR). Melalui integrasi ini,
+BUG OUT! memungkinkan anak memahami konsep abstrak pemrograman seperti
+algoritma, looping, branching, hingga debugging melalui aktivitas bermain yang
+interaktif, konkret, dan inklusif tanpa ketergantungan pada perangkat komputer
+berspesifikasi tinggi.
+Nama “BUG OUT!” diadopsi dari terminologi "bug" dalam dunia ilmu
+komputer yang merujuk pada kesalahan logika dalam kode program. Filosofi di balik
+nama ini sederhana namun fundamental: mengajak anak-anak untuk berani "mengusir
+bug" atau menyelesaikan masalah (problem solving) melalui strategi permainan.
+Nama ini dipilih untuk menanamkan pola pikir (mindset) bahwa pemrograman adalah
+aktivitas yang menyenangkan, aktif, dan penuh tantangan, bukan sesuatu yang rumit
+atau membosankan. Identitas merek ini dirancang dengan nuansa energik agar relevan
+dengan ekosistem teknologi masa depan namun tetap ramah anak.
+Secara operasional, model bisnis BUG OUT! mencakup pengembangan dan
+komersialisasi ekosistem produk yang terdiri atas:
+1.​ Produk Fisik: Perangkat permainan berupa papan modular dan kartu syntax
+yang dilengkapi marker AR unik.
+
+2.​ Platform Digital: Aplikasi seluler yang berfungsi sebagai AR Scanner dan AI
+Movement Engine untuk memvisualisasikan logika permainan.
+3.​ Layanan Edukasi: Pengembangan konten berkelanjutan melalui expansion
+pack (paket tambahan), kurikulum pendamping sekolah, dan penyelenggaraan
+kompetisi logika antar siswa.
+Visi utama BUG OUT! adalah menjadi platform pembelajaran Computational
+Thinking paling inklusif di Indonesia, serta menjadi pionir dalam menciptakan
+standarisasi permainan edukasi hybrid yang dapat diakses oleh anak-anak dari
+berbagai latar belakang ekonomi. Sebagai tujuan jangka panjang, pada tahun 2027,
+BUG OUT! menargetkan ekspansi pasar regional ke kawasan ASEAN serta etablasi
+ekosistem kompetisi coding berbasis kartu tingkat nasional (National Card-Coding
+Championship) guna mencetak talenta digital sejak usia dini.
+
+2.2​ Tujuan Mulia.
+BUG OUT! didirikan dengan keyakinan fundamental bahwa literasi digital
+adalah hak asasi anak di abad ke-21, bukan sekadar privilese bagi mereka yang
+memiliki fasilitas lengkap. Oleh karena itu, tujuan mulia utama usaha ini adalah
+mendemonkratisasi akses pendidikan teknologi di Indonesia. Kami bertekad
+menjembatani kesenjangan digital (digital divide) dengan menghadirkan media
+pembelajaran yang inklusif, terjangkau, dan tidak bergantung pada infrastruktur
+komputer yang mahal, sehingga anak-anak dari berbagai lapisan ekonomi memiliki
+garis start yang sama dalam mengenal logika masa depan.
+Secara spesifik, tujuan mulia BUG OUT! mencakup tiga dimensi dampak:
+1.​ Transformasi Paradigma Pendidikan: Mengubah stigma bahwa coding itu
+sulit, abstrak, dan membosankan menjadi aktivitas yang menyenangkan dan
+konkret.
+2.​ Kesehatan Digital Anak: Mengalihkan kebiasaan anak dari konsumsi gadget
+pasif (passive screen time) menjadi interaksi digital yang aktif dan produktif
+(active learning), sehingga mengurangi kekhawatiran orang tua terhadap
+dampak negatif gawai.
+3.​ Dukungan Terhadap SDGs: Usaha ini secara langsung berkontribusi pada
+Sustainable Development Goals (SDGs) Poin 4: Pendidikan Berkualitas
+(Quality Education).
+Bagi kami, keberlanjutan BUG OUT! tidak hanya diukur dari profitabilitas
+finansial, melainkan dari seberapa banyak anak Indonesia yang berani berkata,
+"Ternyata coding itu seru dan aku bisa melakukannya!". Kami hadir untuk
+
+memastikan tidak ada talenta masa depan yang tertinggal hanya karena keterbatasan
+akses.
+2.3​ Konsumen Potensial dan/atau Analisis Pasar.
+Untuk memastikan penetrasi pasar yang efektif dan tepat sasaran, BUG OUT!
+menerapkan analisis mendalam menggunakan dua pendekatan utama: Analisis STP
+(Segmentation, Targeting, Positioning) untuk memetakan profil konsumen, dan
+Analisis Ukuran Pasar (Market Sizing) untuk memvalidasi potensi ekonomi bisnis.
+2.3.1 Analisis STP (Segmentation, Targeting, Positioning).
+A. Segmentasi Pasar (Segmentation) Kami mengelompokkan pasar potensial
+berdasarkan empat dimensi utama:
+1.​ Demografis:
+a.​ Pengguna (User): Anak usia 7–14 tahun (SD–SMP awal),
+periode emas perkembangan kognitif logika.
+b.​ Pembeli (Decision Maker): Orang tua usia 25–45 tahun
+(Generasi Milenial & Gen X), Status Ekonomi Sosial (SES)
+kelas A dan B (Menengah ke Atas).
+2.​ Geografis:
+a.​ Wilayah Urban dan Sub-urban (Tier 1 & 2) seperti
+Jabodetabek, Bandung, Surabaya, dan Medan, di mana
+penetrasi smartphone tinggi namun akses ke pendidikan coding
+formal masih terbatas atau mahal.
+3.​ Psikografis:
+a.​ Education-Conscious Parents: Orang tua yang menganggap
+teknologi adalah skill wajib masa depan, namun memiliki
+screen time anxiety (kecemasan terhadap adiksi gawai anak).
+b.​ Tech-Savvy Kids: Anak-anak yang terbiasa dengan antarmuka
+digital namun membutuhkan stimulasi motorik dan sosial.
+4.​ Perilaku (Behavioral):
+a.​ Keluarga yang aktif mencari alternatif hiburan edukatif di akhir
+pekan.
+b.​ Sekolah yang sedang beradaptasi dengan Kurikulum Merdeka
+(Projek Penguatan Profil Pelajar Pancasila) dan membutuhkan
+alat peraga STEM yang praktis.
+B. Target Pasar (Targeting) Berdasarkan segmentasi di atas, BUG OUT!
+menetapkan dua fokus target pasar:
+1.​ Primary Market (B2C - Direct to Consumer): "The Modern Worried
+Parents". Keluarga urban milenial yang memiliki daya beli stabil,
+
+familiar dengan teknologi AR/Apps, dan sedang mencari solusi untuk
+mengalihkan anak dari game pasif ke aktivitas produktif.
+2.​ Secondary Market (B2B - Institutional): Sekolah Dasar & Lembaga
+Kursus. Institusi pendidikan yang menghadapi kendala infrastruktur
+(tidak punya lab komputer memadai 1:1) namun dituntut mengajarkan
+literasi digital. BUG OUT! menjadi solusi "Lab Komputer Saku" yang
+efisien.
+C. Posisi Pasar (Positioning) Dalam peta persaingan industri mainan dan
+edutech, BUG OUT! memposisikan diri sebagai: “The First Affordable
+Hybrid AR Coding Game in Indonesia”. Kami mengisi celah pasar (market
+gap) dengan menawarkan nilai unik:
+1.​ Berbeda dari Board Game Biasa: Kami menawarkan visualisasi
+real-time via AR, sehingga anak bisa melihat dampak langsung dari
+logika mereka.
+2.​ Berbeda dari Aplikasi Coding Murni: Kami mengembalikan interaksi
+fisik (tactile experience) yang hilang di aplikasi digital, menjaga
+kesehatan mata dan sosialisasi anak.
+3.​ Berbeda dari game coding lainnya: Harga yang jauh lebih terjangkau
+(Rp 150.000) dibandingkan biaya kursus bulanan atau perangkat
+robotik.
+2.3.2 Ukuran Pasar (Market Size).
+
+Mengacu pada data populasi siswa sekolah dasar di kota-kota besar
+Indonesia, potensi pasar BUG OUT! diproyeksikan menggunakan metode
+Top-Down Analysis sebagai berikut:
+A.​ TAM (Total Addressable Market): ~24 Juta Siswa. Total populasi
+siswa SD di seluruh Indonesia yang merupakan potensi maksimal
+pasar edukasi nasional.
+
+B.​ SAM (Serviceable Available Market): ~1,8 Juta Keluarga. Siswa SD
+di 5 Kota Besar (Urban) yang berasal dari keluarga SES A-B dan
+memiliki akses smartphone yang memadai. (Estimasi Nilai Pasar: Rp
+270 Miliar).
+C.​ SOM (Serviceable Obtainable Market): 3.000 – 5.000 Unit. Target
+realistis penetrasi awal pada tahun pertama operasional (0,2% dari
+SAM). (Proyeksi Omzet: Rp 450 Juta – Rp 750 Juta).
+2.3.3 Analisis Kompetitor .
+Untuk memvalidasi posisi pasar BUG OUT!, kami melakukan analisis
+komparatif terhadap pemimpin pasar (market leaders) di industri media
+pembelajaran coding anak, baik kompetitor langsung maupun tidak langsung.
+Analisis ini memetakan kekuatan dan kelemahan pemain yang sudah ada
+untuk menonjolkan keunggulan kompetitif (Unique Selling Proposition) BUG
+OUT!. Berikut adalah perbandingan Head-to-Head antara BUG OUT! dengan
+merek-merek global dan solusi lokal yang ada saat ini:
+Fitur / Aspek
+
+BUG OUT!
+(Usulan)
+
+Robot Turtles
+(ThinkFun)
+
+Osmo Coding
+(Tangible Play)
+
+Scratch (MIT
+Media Lab)
+
+Jenis Produk
+
+Hybrid (Fisik +
+AR)
+
+Fisik (Board
+Game Murni)
+
+Hybrid (Fisik + Digital (Software
+iPad)
+Murni)
+
+Estimasi Harga
+
+Rp 150.000
+(Terjangkau)
+
+± Rp 450.000
+(Impor)
+
+± Rp 1.800.000
+Gratis (Software)
+(Starter Kit)
+
+Infrastruktur
+Wajib
+
+Smartphone
+(Android
+Entry-level)
+
+Tidak Ada
+
+Tablet/iPad
+(High-End)
+
+Laptop/PC
+
+Fitur AR /
+Visualisasi
+
+Ada (Real-time
+3D)
+
+Tidak Ada
+(Imajinasi)
+
+Ada
+
+Ada (Di Layar
+Monitor)
+
+Bahasa
+Pengantar
+
+Bahasa Indonesia
+
+Bahasa Inggris
+
+Bahasa Inggris
+
+Inggris (Default)
+
+Interaksi Sosial
+
+Tinggi (Main
+Bersama)
+
+Tinggi
+
+Sedang (Single
+Player)
+
+Rendah (Soliter)
+
+Ketersediaan
+
+Lokal & Mudah
+Didapat
+
+Sulit (Harus
+Impor)
+
+Toko Apple /
+Reseller
+
+Download
+
+Berdasarkan matriks di atas, BUG OUT! mengisi celah pasar (Market Gap)
+yang signifikan yang tidak tersentuh oleh kompetitor raksasa:
+1.​ Melawan Osmo Coding (Faktor Harga & Aksesibilitas): Osmo adalah
+pemimpin pasar global untuk AR Coding, namun harganya sangat
+
+mahal (>Rp 1,5 Juta) dan umumnya hanya berjalan di ekosistem
+Apple (iPad). BUG OUT! mendisrupsi ini dengan harga 10x lebih
+murah dan kompatibilitas pada HP Android murah yang dimiliki
+mayoritas keluarga Indonesia.
+2.​ Melawan Robot Turtles (Faktor Visualisasi): Robot Turtles adalah
+board game coding klasik. Kelemahannya adalah anak harus
+"membayangkan" gerakan robot. BUG OUT! unggul dengan teknologi
+AR, di mana anak bisa melihat validasi langsung (robot
+bergerak/menabrak) di layar, membuat pemahaman logika debugging
+menjadi lebih konkret.
+3.​ Melawan Scratch (Faktor Kesehatan & Perangkat): Scratch memang
+gratis, namun membutuhkan Laptop/PC yang belum tentu dimiliki
+semua anak SD di Indonesia. Selain itu, Scratch 100% berbasis layar
+(passive screen time). BUG OUT! menawarkan solusi Unplugged
+yang lebih sehat bagi mata dan motorik anak, serta jauh lebih inklusif
+karena hanya butuh smartphone.
+4.​ Melawan Kursus Robotik (Faktor Ekonomi): Kursus robotik sangat
+efektif namun eksklusif bagi kalangan elit karena biaya bulanan yang
+tinggi. BUG OUT! memposisikan diri sebagai "Lab Komputer Saku"
+yang bisa dibeli sekali putus (one-time purchase) dengan harga setara
+satu kali makan keluarga, mendemokratisasi akses pendidikan coding
+berkualitas.
+BUG OUT! adalah satu-satunya produk yang berada di titik temu
+(sweet spot) antara: Teknologi Canggih (AR), Harga Affordable, dan Kearifan
+Lokal.
+BUG OUT! berada dalam pasar yang tumbuh cepat, membutuhkan inovasi
+baru, dan memiliki gap yang besar antara kebutuhan literasi digital dan akses
+infrastruktur. Dengan segmentasi yang jelas, target pasar yang realistis, serta
+positioning unik sebagai hybrid AR coding game, produk ini memiliki potensi besar
+untuk mengambil pangsa pasar signifikan, baik di ranah keluarga (B2C) maupun
+institusi pendidikan (B2B).
+
+2.4​ Produk dan/atau Layanan.
+
+BUG OUT! adalah produk inovasi Edutech Hybrid yang menggabungkan
+interaksi sosial permainan papan (board game) dengan kecanggihan visual
+Augmented Reality (AR). Produk ini dirancang sebagai media pembelajaran logika
+pemrograman (unplugged coding) yang inklusif untuk anak usia 7–14 tahun,
+memungkinkan mereka memahami konsep algoritma tanpa memerlukan perangkat
+komputer yang mahal.
+Produk ini terdiri dari integrasi dua komponen utama: Perangkat Keras
+(Hardware) dan Perangkat Lunak (Software).
+A. Detail Produk Fisik (Hardware)
+Setiap unit Starter Pack BUG OUT! berisi komponen berkualitas
+tinggi dengan desain bertema Neon Cyberpunk yang menarik bagi anak-anak:
+1.​ Dek Kartu Syntax (60 Kartu) Kartu ini berfungsi sebagai "baris kode"
+yang disusun pemain untuk memberikan instruksi kepada karakter
+robot. Terbagi menjadi 3 kategori warna untuk memudahkan
+identifikasi fungsi:
+a.​ Command Cards (Biru - 36 Kartu): Instruksi gerak dasar
+seperti Move Forward, Rotate Left/Right, dan Jump.
+b.​ Logic Cards (Kuning - 14 Kartu): Instruksi efisiensi memori
+(Loop 2x, Function) dan logika kondisional (If_Wall).
+c.​ Glitch Cards (Merah - 10 Kartu): Kartu interaksi kompetitif
+untuk menyabotase strategi lawan (Lag, Swap, 404 Error).
+2.​ Papan Modular (20 Keping) Berbeda dengan papan permainan
+konvensional yang statis, BUG OUT! menggunakan sistem tiles
+(kepingan) yang dapat dibongkar-pasang, terdiri dari:
+
+a.​ 16 Keping Arena (4x4 Grid): Area permainan utama yang
+memuat elemen rintangan visual seperti Firewall (Tembok)
+dan Portal.
+b.​ 4 Keping Start Base: Zona aman di luar arena sebagai titik
+mulai pemain.
+c.​ Fitur: Modularitas ini memungkinkan pemain menyusun
+ribuan variasi bentuk peta (Infinite Replayability), melatih
+kreativitas dan adaptabilitas strategi.
+3.​ Sistem Token & Resource Alat bantu visual untuk mengajarkan
+manajemen sumber daya komputer:
+a.​ Pion Karakter: 4 Robot "CHIP" (Pemain) dan 1 Monster
+"GLITCHY" (Target).
+b.​ Token RAM (Kuning): Mata uang energi yang membatasi
+jumlah langkah per giliran, mengajarkan konsep efisiensi
+memori.
+c.​ Token HP (Merah): Indikator "nyawa" robot yang berkurang
+jika terjadi System Crash (menabrak tembok).
+B. Detail Produk Digital (Aplikasi AR).
+
+Aplikasi mobile (Android/iOS) ini berfungsi sebagai "Compiler" dan "Wasit
+Digital". Aplikasi dirancang dengan prinsip Active Screen Time, di mana gawai
+hanya digunakan 20% dari total waktu bermain untuk keperluan validasi.
+1.​ AR Scanner & Validator: Menggunakan kamera smartphone untuk memindai
+urutan kartu fisik, memvalidasi logika (syntax check), dan memvisualisasikan
+animasi 3D robot bergerak di atas meja secara real-time.
+2.​ AI Monster Engine: Algoritma cerdas yang mengendalikan pergerakan musuh
+(Glitchy) secara semi-acak, menciptakan dinamika permainan yang tidak
+tertebak.
+
+3.​ Dynamic Events (Hidden Items): Aplikasi dapat memunculkan item digital
+tersembunyi di papan fisik, seperti RAM Boost (Bonus Energi), yang hanya
+terlihat melalui layar HP untuk mendorong eksplorasi.
+C. Keunikan dan Diferensiasi (Unique Selling Propositions)
+Apa yang membuat BUG OUT! berbeda dari pesaing?
+1.​ Konsep Active Screen Time (80:20): Berbeda dengan game edukasi digital
+yang membuat anak pasif menatap layar terus-menerus, BUG OUT!
+menitikberatkan 80% aktivitas pada strategi fisik dan interaksi sosial tatap
+muka. Smartphone hanyalah alat bantu verifikasi.
+2.​ Simulasi "Resource Management" Nyata: Mekanisme penggunaan Token
+RAM mengajarkan anak bahwa dalam pemrograman, memori adalah sumber
+daya terbatas yang harus dihemat. Ini adalah konsep ilmu komputer mendalam
+yang jarang ditemukan pada mainan sejenis.
+3.​ Visualisasi Konkret via AR: Berbeda dengan board game biasa di mana
+pemain harus membayangkan gerakan, fitur AR BUG OUT! memberikan
+umpan balik visual instan. Jika anak salah menyusun kode, mereka melihat
+langsung robotnya "menabrak" tembok di layar, mempermudah proses
+pemahaman Debugging (perbaikan kesalahan).
+4.​ Harga Terjangkau (Affordability): Sebagai solusi "Lab Komputer Saku",
+harga satu set BUG OUT! (estimasi Rp 150.000) jauh lebih murah
+dibandingkan biaya game coding atau pengadaan laptop untuk anak.
+D. Manfaat Utama bagi Konsumen
+1.​ Bagi Anak: Mempelajari Computational Thinking (Algoritma, Pola,
+Abstraksi) dengan cara yang sangat menyenangkan tanpa merasa sedang
+belajar (stealth learning).
+2.​ Bagi Orang Tua: Memberikan ketenangan pikiran karena anak beralih dari
+konsumsi konten hiburan pasif ke aktivitas produktif yang melatih logika,
+sekaligus menjadi media bonding keluarga yang seru.
+3.​ Bagi Sekolah: Menyediakan alat peraga ajar yang praktis dan murah untuk
+mata pelajaran Informatika atau ekstrakurikuler, mendukung penerapan
+Kurikulum Merdeka tanpa beban infrastruktur berat.
+
+2.5​Inovasi dan Keunggulan.
+
+BUG OUT! mendisrupsi pasar media pembelajaran konvensional dengan
+mengusung pendekatan "Tangible Coding" (pemrograman yang bisa disentuh). Kami
+menghadirkan ekosistem belajar yang menyeimbangkan kecanggihan teknologi
+dengan kebutuhan motorik anak. Berikut adalah inovasi utama yang membedakan
+BUG OUT! dari produk lain di pasar:
+A.​ Inovasi Teknologi: Integrasi Hybrid AR (Fisik + Digital)
+Berbeda dengan aplikasi coding yang 100% digital atau board game biasa
+yang 100% analog, BUG OUT! menggabungkan keduanya.
+1.​ Mekanisme Kerja: Menggunakan teknologi Marker-Based Image
+Recognition, di mana aplikasi memindai kartu fisik dan
+menerjemahkannya menjadi animasi 3D secara real-time.
+2.​ Keunggulan: Anak dapat "melihat" logika abstrak (seperti looping atau
+variable) menjadi visual yang konkret. Jika kode salah, anak melihat
+robotnya menabrak tembok di layar, memberikan pemahaman instan
+(instant feedback).
+B. Inovasi Pedagogis: Konsep "Active Screen Time" (Rasio 80:20)
+Kami menjawab keresahan orang tua mengenai kecanduan gawai dengan
+inovasi desain pengalaman pengguna (User Experience):
+1.​ Proses: 80% waktu bermain dihabiskan untuk strategi fisik (menyusun
+kartu, berdiskusi, mengatur papan), dan hanya 20% waktu digunakan
+menatap layar HP untuk validasi.
+2.​ Keunggulan: Mengubah gawai dari "sumber masalah" (pasif) menjadi
+"alat bantu produktif" (aktif), menjaga kesehatan mata dan melatih
+interaksi sosial.
+C. Inovasi Mekanik Game: Simulasi "Resource Management".
+
+BUG OUT! adalah satu-satunya permainan edukasi dasar yang mengajarkan
+konsep efisiensi memori komputer (RAM) secara gamifikasi.
+1.​ Fitur: Penggunaan Token RAM membatasi jumlah kartu/langkah yang
+bisa dieksekusi dalam satu giliran.
+2.​ Keunggulan: Anak tidak hanya belajar menyusun perintah, tetapi
+dipaksa berpikir kritis untuk melakukan optimasi algoritma
+(menyelesaikan masalah dengan langkah seefisien mungkin), sebuah
+kompetensi inti dalam ilmu komputer.
+D. Inovasi Sistem: AI Monster & Modular Board.
+Kami mengatasi kelemahan board game tradisional yang sering
+membosankan setelah dimainkan beberapa kali.
+1.​ Fitur: Pergerakan musuh (Glitchy) dikendalikan oleh AI Engine
+semi-acak di aplikasi, dan papan permainan bersifat modular (bisa
+disusun ulang menjadi ribuan bentuk).
+2.​ Keunggulan: Menawarkan Infinite Replayability. Setiap sesi
+permainan menghadirkan tantangan baru yang melatih kemampuan
+adaptasi (adaptive learning).
+E. Inovasi Bisnis: Cost Leadership (Harga Terjangkau).
+Kami mendemokratisasi akses pendidikan teknologi yang selama ini
+eksklusif.
+1.​ Strategi: Model bisnis Freemium Hardware dengan harga Starter Pack
+estimasi Rp 150.000.
+2.​ Keunggulan: Jauh lebih murah dibandingkan alat peraga robotik (Rp
+2-3 Juta) atau kursus coding bulanan, menjadikan BUG OUT! solusi
+inklusif yang bisa masuk ke sekolah-sekolah dengan anggaran
+terbatas.
+Dengan kombinasi unik antara harga yang terjangkau, teknologi AR yang
+imersif, dan nilai edukasi yang mendalam, BUG OUT! memiliki posisi tawar yang
+kuat (Unique Selling Point) untuk memenangkan pasar edutech Indonesia yang besar
+namun belum tergarap optimal.
+2.6​ Sumber Daya.
+Keberhasilan eksekusi BUG OUT! didukung oleh optimalisasi empat pilar
+sumber daya utama: Modal Manusia (Human Capital), Material Produksi,
+Infrastruktur Teknologi, dan Fasilitas Operasional. Strategi pengelolaan sumber daya
+ini dirancang dengan prinsip Lean Startup untuk memastikan efisiensi biaya namun
+tetap menghasilkan kualitas produk Edutech yang premium.
+A. Sumber Daya Manusia (Tim Pelaksana).
+
+Tim kami terdiri dari individu dengan kompetensi lintas disiplin (Bisnis,
+Teknologi, dan Desain) yang saling melengkapi. Struktur organisasi dirancang
+ramping (agile) untuk mempercepat pengambilan keputusan.
+Nama Anggota
+
+Jabatan (contoh)
+
+Muhammad Dzaki
+
+CEO (Chief Executive
+Officer)
+
+Ruth Irene
+Caristha
+Sihombing
+
+CPO (Chief Product
+Officer)
+
+Khilfa Fasya Najla
+
+CMO (Chief
+Marketing Officer)
+
+Deskripsi Pekerjaan
+Strategic Lead. Mengatur visi jangka
+panjang, menjalin kemitraan strategis (B2B
+dengan sekolah/vendor), manajemen arus kas
+(cashflow), dan memastikan pencapaian
+milestone bisnis.
+Product & Tech Lead. Bertanggung jawab
+atas roadmap pengembangan produk fisik
+dan digital, memimpin pengembangan
+algoritma gameplay, serta mengawasi teknis
+pengembangan aplikasi AR (Unity/Vuforia).
+Growth & Creative Lead. Mengelola strategi
+branding, kampanye digital, desain visual
+(UI/UX & Kemasan), serta menjaga
+hubungan dengan komunitas pengguna
+(community engagement).
+
+B. Sumber Daya Bahan Baku (Produk Fisik).
+Untuk menjamin durabilitas produk saat digunakan oleh anak-anak, kami
+menetapkan standar spesifikasi industri board game:
+1.​ Kartu Syntax: Menggunakan kertas Art Carton 310 gsm dengan
+finishing laminasi doff (tahan air/cipratan) dan sudut rounded (aman
+untuk anak).
+2.​ Papan Modular (Tiles): Menggunakan bahan Greyboard tebal 2mm
+dilapisi stiker kromo cetak resolusi tinggi, memastikan papan kokoh
+dan tidak mudah melengkung.
+3.​ Token Karakter: Menggunakan bahan Akrilik 3mm (potong laser) atau
+Punch Board tebal untuk memberikan kesan premium dan tactile.
+4.​ Kemasan (Packaging): Model Hardbox atau Corrugated Box tebal
+dengan desain cover menarik untuk meningkatkan nilai jual di rak
+toko.
+C. Sumber Daya Teknologi (Ekosistem Digital).
+Pengembangan aplikasi AR dan sistem pendukung menggunakan teknologi
+terkini yang efisien:
+1.​ Development Engine: Unity 3D sebagai engine utama pengembangan
+aplikasi lintas platform (Android/iOS).
+
+2.​ AR Framework: Vuforia SDK atau AR Foundation untuk pemindaian
+marker kartu yang cepat dan stabil.
+3.​ 3D Assets Creation: Blender untuk pemodelan karakter (Robot Chip &
+Glitchy) dan animasi.
+4.​ Collaboration Tools: Git/GitHub untuk manajemen versi kode (version
+control) dan kolaborasi tim pengembang.
+5.​ Deployment: Akun Google Play Console untuk distribusi aplikasi ke
+pasar luas.
+D. Fasilitas dan Mitra Operasional.
+Untuk mendukung operasional harian dan produksi, kami memanfaatkan
+fasilitas:
+1.​ Workspace: Memanfaatkan fasilitas inkubator bisnis kampus
+(Co-working Space) untuk menekan biaya sewa kantor di tahap awal.
+2.​ Perangkat Keras: Laptop spesifikasi rendering untuk pengembangan
+aset 3D dan smartphone berbagai spesifikasi untuk uji kompatibilitas
+AR (device testing).
+3.​ Mitra Manufaktur: Bekerja sama dengan vendor percetakan spesialis
+packaging dan board game untuk produksi massal, menghilangkan
+kebutuhan investasi mesin cetak sendiri (outsourcing).
+4.​ Kanal Distribusi: Toko daring di marketplace (Shopee/Tokopedia) dan
+akun media sosial (Instagram/TikTok) sebagai etalase digital utama.
+2.7​ Pemasaran.
+Strategi pemasaran BUG OUT! dirancang secara holistik untuk menjangkau
+dua segmen utama pasar keluarga (B2C) dan institusi pendidikan (B2B) dengan
+pendekatan yang memadukan psikologi konsumen, kenyamanan akses, dan bauran
+pemasaran taktis. Kami menggunakan tiga kerangka kerja utama: AIDA untuk
+komunikasi, 4C untuk orientasi pelanggan, dan 7P untuk eksekusi operasional.
+A. Pendekatan Komunikasi: Model AIDA
+Untuk mengubah audiens dari sekadar "tahu" menjadi "pembeli loyal", kami
+menyusun narasi komunikasi bertahap:
+1.​ Attention (Perhatian):
+Menampilkan "Wow Moment" melalui konten video pendek
+(TikTok/Reels) yang memperlihatkan reaksi anak saat robot 3D
+muncul dari kartu fisik. Visual AR yang futuristik menjadi daya tarik
+utama untuk menghentikan scrolling audiens.
+2.​ Interest (Minat):
+Mengedukasi pasar tentang "Active Screen Time". Kami membuat
+konten edukatif yang menjawab keresahan orang tua: "Bagaimana
+
+cara anak belajar coding tanpa laptop mahal?". Ini membangun
+relevansi produk dengan kebutuhan mereka.
+3.​ Desire (Keinginan):
+Membangun kredibilitas melalui Social Proof. Kami menampilkan
+testimoni guru, ulasan komunitas board game, dan video demo
+penggunaan di kelas untuk membuktikan bahwa BUG OUT! bukan
+sekadar mainan, melainkan investasi pendidikan.
+4.​ Action (Tindakan):
+Konversi penjualan melalui penawaran terbatas (Bundling Starter
+Pack + Expansion) dan kampanye "BUG OUT! Goes to School" yang
+memungkinkan pembelian langsung di tempat (on-the-spot).
+B. Orientasi Konsumen: Analisis 4C
+Kami memastikan produk ini relevan dengan sudut pandang konsumen
+modern:
+1.​ Customer Solution: Orang tua membutuhkan solusi agar anak tidak
+pasif bermain gawai, sementara sekolah butuh alat peraga STEM yang
+murah. BUG OUT! menjawab keduanya dengan solusi hybrid yang
+menyeimbangkan teknologi dan motorik.
+2.​ Cost to Customer: Dengan harga Rp 150.000, produk ini menawarkan
+nilai ekonomis tinggi dibandingkan biaya kursus coding bulanan (Rp
+300rb-900rb) atau mainan robotik impor (jutaan rupiah).
+3.​ Convenience: Aksesibilitas maksimal. Produk fisik mudah dibeli di
+marketplace, dan aplikasi pendukung dapat diunduh gratis di
+PlayStore/AppStore dengan spesifikasi HP standar.
+4.​ Communication: Membangun dialog dua arah. Kami tidak hanya
+"berjualan", tetapi membangun komunitas melalui media sosial dan
+kompetisi antar-sekolah untuk menjaga keterlibatan pengguna
+(engagement).
+C. Bauran Pemasaran: Strategi 7P
+Untuk memastikan eksekusi yang presisi, kami menerapkan bauran pemasaran
+komprehensif:
+1.​ Product (Produk):
+a.​ Integrasi mulus antara Kartu Syntax Fisik dan Aplikasi AR.
+b.​ Fitur edukasi mendalam: Simulasi RAM, Debugging, dan
+Algoritma.
+c.​ Desain visual Neon Cyberpunk yang menarik minat anak
+namun tetap ergonomis.
+2.​ Price (Harga):
+
+a.​ Strategi Penetration Pricing untuk Starter Pack guna
+membangun basis pengguna.
+b.​ Strategi Upselling melalui penjualan Expansion Pack
+(karakter/level baru) dan lisensi kurikulum sekolah (B2B).
+3.​ Place (Saluran Distribusi):
+a.​ Online: Official Store di Shopee/Tokopedia dan Website
+Resmi.
+b.​ Offline: Kemitraan dengan toko buku edukasi, pameran
+mainan, dan direct selling ke sekolah dasar.
+4.​ Promotion (Promosi):
+a.​ Digital: Influencer Marketing (Parenting & Tech Reviewer),
+Iklan Tertarget (Meta Ads).
+b.​ Event: Roadshow "BUG OUT! Academy" berupa kompetisi
+mini di sekolah-sekolah untuk mendemonstrasikan keseruan
+produk.
+5.​ People (SDM):
+a.​ Tim yang terdiri dari pengembang teknologi AR dan edukator
+yang memastikan produk tidak hanya canggih secara teknis,
+tetapi juga valid secara pedagogis (metode pengajaran).
+6.​ Process (Proses Layanan):
+a.​ Onboarding yang mudah: Beli Kartu -> Scan QR Aplikasi ->
+Main. Tutorial interaktif di dalam aplikasi memandu pengguna
+baru langkah demi langkah tanpa perlu membaca manual tebal.
+7.​ Physical Evidence (Bukti Fisik):
+a.​ Kualitas material kartu yang tebal (durable), kemasan boks
+premium yang kokoh, serta antarmuka aplikasi (User
+Interface) yang profesional dan ramah anak.
+
+BAB III
+RENCANA KEGIATAN DAN PENGGUNAAN ANGGARAN
+3.1​Rencana Kegiatan.​
+Bulan
+No
+
+Nama Kegiatan
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+1
+
+Finalisasi Desain & Playtest
+
+2
+
+Validasi & Update Aplikasi AR
+
+3
+
+Produksi Batch Pilot (50 Unit)
+
+4
+
+Rilis Aplikasi di PlayStore
+
+5
+
+Kampanye Digital "Active Screen Time"
+
+6
+
+Roadshow Sekolah (Trial Class)
+
+7
+
+Kerjasama Influencer & Reviewer
+
+8
+
+Evaluasi & Laporan Akhir
+
+Rencana kegiatan BUG OUT! dirancang secara Agile dan Lean dengan
+memprioritaskan validasi pasar (terutama di segmen pendidikan) dan optimalisasi
+integrasi teknologi Hybrid AR. Implementasi dibagi menjadi tiga fase utama:
+Finalisasi dan Produksi, Penetrasi Pasar Edukasi, dan Skalabilitas Operasional.
+3.1.1 Fase I: Finalisasi Produk dan Produksi Massal Awal (Bulan 1–3) .
+Fase ini bertujuan untuk mengunci desain akhir produk fisik dan
+digital, serta menghasilkan inventory awal yang siap didistribusikan.
+A. Penyelesaian Desain Produk (Minggu 1–4)
+1.​ Pengujian Aturan dan Balancing (Playtest Final): Melakukan playtest
+intensif terhadap mekanisme inti seperti "The RAM Rule," resolusi
+Collision Battle, dan dampak Glitch Cards untuk memastikan
+gameplay seimbang, menarik, dan secara pedagogis akurat dalam
+mereplikasi konsep pemrograman. Hasilnya adalah Dokumen Final
+Game Rules Ver. 1.0.
+2.​ Validasi Teknisi Aplikasi AR: Menguji stabilitas aplikasi BUG OUT!
+AR Scanner pada minimal 10 model smartphone umum (low-end
+hingga high-end) untuk memastikan inklusivitas. Finalisasi algoritma
+pergerakan AI Glitchy dan memastikan pemindaian kartu berjalan
+cepat (instant feedback).
+3.​ Finalisasi Desain Cetak: Mengunci spesifikasi bahan baku (Art Carton
+310 gsm, Greyboard 2mm) dan desain grafis final print untuk semua
+komponen (Kartu, Papan Modular, Token).
+B. Produksi Batch Pilot (Bulan 2–3).
+1.​ Manufaktur Awal: Mengamankan kontrak dengan vendor spesialis
+board game untuk memproduksi Batch Pilot (50 Unit). Produksi awal
+
+ini penting untuk quality control (QC) material fisik dan efisiensi
+logistik.
+2.​ Penerbitan Aplikasi: Mengunggah dan memublikasikan BUG OUT!
+AR Scanner ke PlayStore dan AppStore, memastikan proses
+onboarding (unduh, install, penggunaan pertama) semudah mungkin.
+3.1.2 Fase II: Penetrasi Pasar dan Kemitraan Edukasi (Bulan 4–6).
+Mengingat keunikan BUG OUT! sebagai alat edukasi (Unplugged
+Coding), fase ini fokus pada marketing yang membangun kredibilitas (Social
+Proof) di mata orang tua dan institusi.
+A. Strategi Edu-Marketing dan Content Drive.
+1.​ Pengembangan Konten B2B (Mode Puzzle): Menyusun Modul
+Kurikulum Pendamping yang memanfaatkan Mode Puzzle,
+mengaitkan setiap level misi dengan capaian pembelajaran (CP) logika
+pemrograman di Kurikulum Merdeka. Modul ini ditujukan untuk guru.
+2.​ Kampanye Active Screen Time: Meluncurkan kampanye konten digital
+yang secara eksplisit menjawab screen time anxiety orang tua,
+memosisikan BUG OUT! sebagai alat bantu produktif (Active Screen
+Time) alih-alih sumber masalah. Konten akan menyoroti rasio 80:20
+(Fisik:Digital).
+3.​ Kemitraan dengan Reviewer Edukasi: Mengirimkan Starter Pack ke
+5–10 Influencer (Parenting, Guru TIK, Board Game Reviewer) untuk
+mendapatkan testimoni video dan Social Proof yang kuat.
+B. Aksi Kunci Kemitraan (B2B/B2G).
+1.​ Program Early Adopter Sekolah: Mengidentifikasi dan menjalin
+kerjasama dengan 5–7 Sekolah Dasar di wilayah Jabodetabek yang
+memiliki program extracurricular STEM. Tawarkan Program Trial
+Class Gratis selama 2–4 sesi untuk mengumpulkan data validasi
+pedagogis dan testimoni.
+2.​ Partisipasi Event Pendidikan: Mengikuti pameran pendidikan atau
+expo teknologi (misal: Indonesia International Education & Training
+Expo) untuk melakukan roadshow demo langsung produk kepada para
+guru dan pengambil keputusan sekolah.
+3.​ Sertifikasi Produk: Mengurus endorsement atau pengakuan dari
+lembaga pendidikan terkait (misal: Asosiasi Guru Informatika) untuk
+memperkuat posisi BUG OUT! sebagai media ajar yang valid.
+3.1.3 Fase III: Skalabilitas dan Pengembangan Berkelanjutan (Bulan 7 dan
+Seterusnya).
+Fase ini fokus pada peningkatan kapasitas produksi, optimalisasi
+profitabilitas, dan perluasan ekosistem produk.
+
+A. Optimalisasi dan Scaling.
+1.​ Analisis Konversi Penjualan: Melakukan evaluasi mendalam terhadap
+data penjualan (B2C dan B2B) untuk mengidentifikasi saluran yang
+paling menguntungkan (misal: Marketplace vs. Direct Selling ke
+Sekolah). Menggunakan data ini untuk meningkatkan kapasitas
+produksi secara bertahap.
+2.​ Pengembangan Expansion Pack: Memulai desain dan produksi
+Expansion Pack (misal: Set Kartu Logika baru, Keping Papan Hazard
+baru) untuk menciptakan recurring revenue (pendapatan berulang) dan
+menjaga engagement pengguna lama.
+3.​ Program Reseller dan Affiliate: Meluncurkan program reseller yang
+menargetkan toko buku edukasi independen dan mitra kursus di luar
+Jawa untuk memperluas jangkauan distribusi secara ekonomis.
+3.2​ Rencana Penggunaan Anggaran.
+Strategi penganggaran BUG OUT! disusun dengan prinsip Lean Startup, di
+mana alokasi dana diprioritaskan pada aktivitas yang menghasilkan validasi pasar dan
+produk siap jual (Minimum Viable Product).Sumber Pendanaan: Pendanaan utama
+untuk fase inisiasi ini direncanakan bersumber dari Dana Hibah Kompetisi
+ADIKARA dan didukung oleh Kontribusi Tunai/In-Kind dari tim pendiri (untuk aset
+laptop/smartphone yang sudah dimiliki). Dana ini akan digunakan sebagai modal
+kerja (Working Capital) untuk memproduksi 50 unit pertama dan akuisisi pelanggan
+awal. Berikut adalah rincian Rencana Anggaran Biaya (RAB):
+Rencana
+Kegiatan
+Utama
+
+Pengembangan
+Pasar, Produk,
+dan Riset
+
+Kegiatan
+
+Nama
+Barang
+
+Kua
+ntita
+s
+
+Satuan
+
+Harga
+Satuan
+(Rp)
+
+Jumlah
+(Rp)
+
+Target
+Capaian
+
+A
+
+B
+
+C
+
+D
+
+E
+
+F=CxE
+
+H= Output
+A
+
+3
+
+Paket
+
+250.000
+
+750.000
+
+Sampel Fisik
+Final Teruji
+
+CPO
+
+CMO
+
+CMO
+
+Cetak
+a.
+Dummy
+Prototypin
+Kartu &
+g&
+Papan
+Validasi
+(Proofing)
+Ads Credit
+b.
+(Meta/TikTok
+Pemasaran
+Ads) &
+Digital
+Konten
+
+3
+
+Bulan
+
+700.000
+
+2.100.000
+
+Traffic ke
+Store &
+Download
+App
+
+c. Aktivasi X-Banner,
+
+1
+
+Paket
+
+800.000
+
+800.000
+
+Terlaksanany
+
+Penangg
+ung
+Jawab
+
+Rencana
+Kegiatan
+Utama
+
+Kegiatan
+
+Nama
+Barang
+
+Kua
+ntita
+s
+
+Satuan
+
+Harga
+Satuan
+(Rp)
+
+Jumlah
+(Rp)
+
+Target
+Capaian
+
+A
+
+B
+
+C
+
+D
+
+E
+
+F=CxE
+
+H= Output
+A
+
+Offline
+
+Brosur &
+Perlengkapa
+n Demo
+Sekolah
+
+Cetak Massal
+a.
+Starter Pack
+Manufaktu
+(Kartu,
+r Batch
+Papan, Box,
+Pilot
+Token)
+Produksi
+
+Legalitas,
+Perijinan,
+Sertifikasi, dll
+
+a Roadshow
+Sekolah
+
+50
+
+Unit
+
+85.000
+
+4.250.000
+
+50 Unit Siap
+Jual
+(Inventory)
+
+CPO
+
+CPO
+
+Lisensi Aset
+3D/Audio
+Premium &
+Plugin AR
+
+1
+
+Paket
+
+1.200.000
+
+1.200.000
+
+Visual
+Aplikasi
+Berkualitas
+
+c.
+Sewa Cloud
+Infrastrukt Server/Datab
+ur Server ase (1 Tahun)
+
+1
+
+Tahun
+
+600.000
+
+600.000
+
+Aplikasi
+Stabil &
+Online
+
+CPO
+
+a.
+Publikasi
+Aplikasi
+
+Akun Google
+Play Console
+(Developer)
+
+1
+
+Akun
+
+400.000
+
+400.000
+
+Aplikasi Rilis
+di PlayStore
+
+CPO
+
+b.
+Pendaftaran
+Perlindung HKI (Merek
+an IP
+Dagang)
+
+1
+
+Sertifik
+1.800.000
+at
+
+1.800.000
+
+Merek
+Terlindungi
+Hukum
+
+CEO
+
+Pembelian
+Pulsa/Kuota
+untuk Testing
+AR Lintas
+HP
+
+1
+
+Paket
+
+300.000
+
+300.000
+
+Aplikasi
+Lancar di
+Berbagai HP
+
+CPO
+
+Packing
+(Bubble
+a. Logistik
+wrap,
+Pengiriman
+Kardus,
+Lakban)
+
+1
+
+Paket
+
+400.000
+
+400.000
+
+Produk Aman
+sampai
+Konsumen
+
+CEO
+
+Kertas, Tinta,
+b.
+Penjilidan
+Administra
+Proposal/Lap
+si
+oran
+
+1
+
+Paket
+
+300.000
+
+300.000
+
+Dokumen
+Administrasi
+Lengkap
+
+CEO
+
+b. Aset
+Digital
+Aplikasi
+
+c. Uji
+Perangkat
+
+Belanja ATK
+dan Penunjang
+
+Penangg
+ung
+Jawab
+
+Rencana
+Kegiatan
+Utama
+
+Kegiatan
+
+Nama
+Barang
+
+Kua
+ntita
+s
+
+Satuan
+
+Harga
+Satuan
+(Rp)
+
+Jumlah
+(Rp)
+
+Target
+Capaian
+
+A
+
+B
+
+C
+
+D
+
+E
+
+F=CxE
+
+H= Output
+A
+
+1
+
+Paket
+
+150.000
+
+150.000
+
+Koordinasi
+Tim Lancar
+
+Langganan
+c.
+Zoom/Tools
+Komunikas
+Kolaborasi
+i Tim
+Premium
+Total
+
+Rp13.050.000
+
+3.3​ Analisis Kelayakan Usaha (Financial Feasibility).
+Keberlangsungan (sustainability) usaha BUG OUT! tidak hanya bertumpu
+pada inovasi teknologi, tetapi juga pada fundamental keuangan yang sehat. Analisis
+berikut menjabarkan perhitungan biaya produksi, potensi keuntungan, dan titik impas
+untuk membuktikan bahwa usaha ini layak secara finansial (feasible) dan memiliki
+potensi skalabilitas tinggi.
+A. Analisis Harga Pokok Produksi (HPP).
+Kami menerapkan strategi Lean Manufacturing dengan menekan biaya
+produksi fisik tanpa mengorbankan kualitas material. Berdasarkan survei
+vendor percetakan dan material, berikut adalah rincian HPP untuk satu unit
+Starter Pack BUG OUT!:
+No
+
+Komponen Biaya
+
+Spesifikasi Teknis
+
+Biaya per Unit
+
+1
+
+Kartu Syntax (60 Pcs)
+
+Art Carton 310gsm, Laminasi Doff,
+Rounded Corner, Full Color (4/4)
+
+Rp 30.000
+
+2
+
+Papan Modular (20
+Tiles)
+
+Greyboard 2mm + Stiker Chromo
+Laminasi (Die Cut)
+
+Rp 25.000
+
+3
+
+Token & Pion (1 Set)
+
+Akrilik 3mm (Laser Cut) atau
+Heavy Punchboard
+
+Rp 10.000
+
+4
+
+Kemasan (Packaging)
+
+Corrugated Box E-Flute + Stiker
+Cover Full Print + Tray Dalam
+
+Rp 15.000
+
+5
+
+Perakitan & Finishing
+
+Biaya tenaga kerja pengepakan &
+QC, Bubble wrap, Manual Book
+
+Rp 5.000
+
+Total HPP (Variable
+Cost)
+
+Biaya modal fisik untuk 1 kotak
+mainan
+
+Rp 85.000
+
+Penangg
+ung
+Jawab
+
+CEO
+
+Catatan: Biaya pengembangan aplikasi AR (software) dikategorikan sebagai
+biaya tetap (Fixed Cost/Investasi Awal) karena aplikasi dapat diduplikasi
+tanpa biaya tambahan (Zero Marginal Cost).
+B. Struktur Harga dan Unit Economics.
+Dengan menetapkan Harga Eceran Tertinggi (HET) sebesar Rp 150.000, BUG
+OUT! menawarkan proposisi nilai yang sangat kompetitif dibandingkan
+produk pesaing impor (rata-rata >Rp 300.000).
+Keterangan
+Harga Jual (Retail
+Price)
+
+Nilai (Rp)
+Rp
+150.000
+
+(-) HPP per Unit
+(=) Laba Kotor
+(Gross Profit)
+
+Rp 85.000
+Rp 65.000
+
+(-) Biaya Pemasaran
+per Unit (Est.)
+
+(=) Laba Bersih
+Operasional
+
+Rp 15.000
+
+Rp 50.000
+
+Presentase
+
+Analisis
+
+100%
+
+Harga sangat kompetitif
+dibanding pesaing (Rp
+300rb++)
+
+57%
+
+Biaya produksi fisik.
+
+43%
+
+Cukup untuk menutupi
+biaya marketing &
+operasional.
+
+10%
+
+Estimasi CAC (Customer
+Acquisition Cost) via
+Ads.
+
+33%
+
+Potensi keuntungan
+bersih per penjualan.
+
+Margin laba kotor sebesar 43% memberikan ruang fiskal yang cukup bagi
+perusahaan untuk memberikan harga grosir (diskon khusus) bagi
+sekolah-sekolah yang membeli dalam jumlah banyak (B2B), tanpa menderita
+kerugian.
+C. Analisis Titik Impas (Break Even Point).
+Untuk mengetahui kapan modal hibah dan investasi awal akan kembali, kami
+melakukan perhitungan BEP Unit dengan asumsi Biaya Tetap (Riset,
+Legalitas, Server, Aset Digital, Alat) sebesar Rp 8.800.000 (Diambil dari total
+RAB dikurangi biaya produksi massal).
+𝑇𝑜𝑡𝑎𝑙 𝐵𝑖𝑎𝑦𝑎 𝑇𝑒𝑡𝑎𝑝
+𝑀𝑎𝑟𝑔𝑖𝑛 𝐾𝑜𝑛𝑡𝑟𝑖𝑏𝑢𝑠𝑖 (𝐻𝑎𝑟𝑔𝑎 − 𝐻𝑃𝑃)
+𝑅𝑝 8.800.000
+= 𝑅𝑝 65.000 ≈ 135 𝑈𝑛𝑖𝑡
+
+𝐵𝐸𝑃(𝑈𝑛𝑖𝑡) =
+𝐵𝐸𝑃(𝑈𝑛𝑖𝑡)
+
+Artinya, BUG OUT! akan mencapai titik impas (balik modal) setelah
+penjualan unit ke-135. Dengan target penjualan konservatif rata-rata 30 unit
+per bulan, BEP diproyeksikan tercapai pada bulan ke-9 operasional.
+
+Uraian
+
+Bulan 1-3 (Fase
+Validasi)
+
+Bulan 4-6 (Fase
+Growth)
+
+Bulan 7-12
+(Fase
+Scale-Up)
+
+TOTAL
+TAHUN 1
+
+Target
+Penjualan
+
+50 Unit
+
+150 Unit
+
+400 Unit
+
+600 Unit
+
+Omzet
+
+Rp 7.500.000
+
+Rp 22.500.000
+
+Rp 60.000.000
+
+Rp 90.000.000
+
+HPP Total
+
+Rp 4.250.000
+
+Rp 12.750.000
+
+Rp 34.000.000
+
+Rp 51.000.000
+
+Laba Kotor
+
+Rp 3.250.000
+
+Rp 9.750.000
+
+Rp 26.000.000
+
+Rp 39.000.000
+
+Biaya
+Operasional
+
+Rp 3.000.000
+
+Rp 4.500.000
+
+Rp 9.000.000
+
+Rp 16.500.000
+
+Laba Bersih
+
+Rp 250.000
+
+Rp 5.250.000
+
+Rp 17.000.000
+
+Rp 22.500.000
+
+Proyeksi di atas menunjukkan bahwa BUG OUT! mampu menghasilkan Laba
+Bersih Tahun Berjalan sebesar Rp 22.500.000 pada tahun pertama dengan
+ROI (Return on Investment) positif. Peningkatan laba yang signifikan di Fase
+3 didorong oleh Economies of Scale, di mana HPP diprediksi turun menjadi
+Rp 75.000/unit seiring dengan peningkatan volume cetak massal.
+
+3.4​ Manajemen Risiko dan Mitigasi.
+Kami menyadari bahwa setiap inovasi memiliki tantangan tersendiri. Oleh
+karena itu, kami telah memetakan potensi risiko teknis, bisnis, dan operasional, serta
+menyiapkan strategi mitigasi untuk memastikan keberlangsungan usaha.
+Kategori Risiko
+
+Potensi Risiko
+
+Risiko Teknis
+
+Aplikasi AR tidak
+berjalan lancar di
+Smartphone
+Low-End ("HP
+Kentang").
+
+Risiko Bisnis
+
+Kompetitor meniru
+desain kartu atau
+mekanisme
+permainan
+
+Dampak
+
+Strategi Mitigasi (Plan B)
+
+High
+
+1.​ Menyediakan fitur "Input
+Manual" di aplikasi, sehingga
+game tetap bisa dimainkan tanpa
+kamera jika AR gagal load.
+
+Medium
+
+1.​ Pendaftaran HKI (Hak Cipta &
+Merek) sebelum launching.
+2.​ Membangun "Community
+Lock-in"; pengguna setia karena
+
+(Plagiasi).
+
+Kualitas cetakan
+Risiko Produksi vendor buruk (warna
+meleset/kartu tipis).
+
+Risiko Pasar
+
+Adopsi pasar lambat
+karena orang tua
+menganggap AR
+rumit.
+
+komunitas dan event-nya, bukan
+sekadar kartunya.
+
+Medium
+
+1.​ Penerapan Quality Control (QC)
+berlapis pada setiap batch
+kedatangan.
+2.​ Kontrak kerja sama dengan
+klausul "Retur Barang Cacat"
+(Defect Return Policy) dengan
+vendor percetakan.
+
+Low
+
+1.​ Menyertakan video tutorial QR
+Code di dalam boks.
+2.​ Fokus pada demo langsung
+(Trial Class) di sekolah untuk
+pembuktian kemudahan
+penggunaan.
+
+3.5​ Roadmap Pengembangan Produk atau Layanan.
+
+Peta jalan pengembangan BUG OUT! dirancang untuk memastikan evolusi produk
+yang berkelanjutan dari sisi teknologi, konten edukasi, dan model bisnis. Kami
+menerapkan strategi Product Lifecycle Expansion untuk memperpanjang siklus hidup
+produk melalui inovasi fitur, ekspansi B2B, hingga penetrasi pasar regional.
+Rencana pengembangan dibagi menjadi tiga horizon waktu strategis:
+A. Tahap Jangka Pendek (0–12 Bulan).
+Pada tahap ini, strategi difokuskan pada stabilitas produk dan validasi
+pasar melalui peluncuran aplikasi AR yang stabil serta penyempurnaan
+gameplay berdasarkan umpan balik pilot project. Sisi akademis diperkuat
+
+dengan menyelaraskan misi permainan agar sesuai Capaian Pembelajaran
+(CP) Kurikulum Merdeka dan menyediakan modul guru, sementara penetrasi
+pasar dilakukan secara agresif lewat roadshow ke 10–15 sekolah dasar serta
+pembentukan forum komunitas (Community Circle) untuk menjamin retensi
+pengguna.
+B. Tahap Jangka Menengah (1–2 Tahun).
+Pada jangka menengah, strategi berfokus pada scale-up dan penciptaan
+pendapatan berulang melalui perilisan Expansion Pack (seperti Function
+Cards) serta fitur kompetisi PvP real-time. Ekspansi ke segmen B2B (sekolah)
+diperkuat dengan peluncuran "BUG OUT! School Kit" yang mencakup
+dashboard monitoring siswa, didukung oleh validasi formal melalui sertifikasi
+media ajar agar produk dapat masuk ke dalam katalog pengadaan resmi
+sekolah swasta maupun negeri.
+C. Tahap Jangka Panjang (2–3 Tahun).
+Pada tahap jangka panjang (2–3 tahun), strategi difokuskan pada
+penguatan ekosistem nasional dan ekspansi regional melalui pengembangan
+IP "BUG OUT! Universe" yang mencakup karakter baru serta buku cerita
+terintegrasi AR. Validasi produk ditingkatkan ke level kompetisi melalui
+penyelenggaraan kejuaraan nasional tingkat SD yang didukung sponsor
+korporasi, sementara jangkauan pasar diperluas ke Asia Tenggara (Malaysia,
+Filipina, Singapura) lewat lokalisasi bahasa dan kemitraan dengan distributor
+Edutech regional.
+Roadmap ini menunjukkan bahwa BUG OUT! berkembang tidak hanya
+sebagai permainan, tetapi sebagai platform pembelajaran teknologi yang luas mulai
+dari media edukasi analog digital, sumber pembelajaran resmi sekolah, hingga
+ekosistem kompetisi nasional. Visi jangka panjang ini memperkuat posisi BUG OUT!
+sebagai solusi edutech inovatif yang skalabel dan berkelanjutan.
+BAB IV
+PENUTUP
+4.1​Kesimpulan.
+BUG OUT! hadir sebagai jawaban strategis atas urgensi pemerataan literasi
+digital di Indonesia. Di tengah tantangan rendahnya skor PISA dan keterbatasan
+infrastruktur komputer di sekolah dasar, produk ini menawarkan solusi terobosan
+berupa media pembelajaran hybrid yang menggabungkan interaksi fisik (tactile)
+dengan kecanggihan visual Augmented Reality (AR). Inovasi ini mendemokratisasi
+akses pendidikan teknologi, memungkinkan setiap anak memahami konsep kompleks
+
+seperti algoritma dan debugging secara intuitif, inklusif, dan terjangkau tanpa
+bergantung pada perangkat keras mahal.
+Secara komersial, BUG OUT! memiliki fundamental bisnis yang kokoh
+dengan keunggulan kompetitif pada struktur biaya produksi yang efisien dan potensi
+High-Margin. Model bisnis ini dirancang untuk keberlanjutan (sustainability) melalui
+strategi diversifikasi produk (Expansion Pack) dan penetrasi pasar ganda: B2C
+(Keluarga Urban) dan B2B (Institusi Pendidikan). Fleksibilitas model hybrid ini
+membuka peluang pendapatan berulang (recurring revenue) sekaligus skalabilitas
+cepat ke pasar nasional.
+Lebih dari sekadar entitas bisnis, BUG OUT! membawa misi sosial yang
+selaras dengan Sustainable Development Goals (SDGs) Poin 4: Pendidikan
+Berkualitas. Kami berkomitmen menciptakan ekosistem belajar yang mengubah
+passive screen time menjadi active learning, mencetak talenta digital masa depan
+yang kritis dan kreatif. Didukung oleh tim yang kompeten dan peta jalan
+pengembangan yang terukur, kami meyakini BUG OUT! layak mendapatkan
+dukungan investasi untuk diwujudkan sebagai pionir transformasi Edutech yang
+berdampak nyata bagi generasi emas Indonesia.
+DAFTAR PUSTAKA
+Asosiasi Penyelenggara Jasa Internet Indonesia (APJII) (2024) Survei Penetrasi &
+Perilaku Pengguna Internet Indonesia 2024. Jakarta: APJII.
+Badan Pusat Statistik (BPS) (2024a) Statistik Pendidikan 2024: Potret Pendidikan
+Indonesia. Jakarta: Badan Pusat Statistik.
+Badan Pusat Statistik (BPS) (2024b) Statistik Telekomunikasi Indonesia 2023:
+Penggunaan Teknologi Informasi dan Komunikasi. Jakarta: Badan Pusat
+Statistik.
+Badan Standar, Kurikulum, dan Asesmen Pendidikan (BSKAP) (2024) Keputusan
+Kepala BSKAP No.032/H/KR/2024 tentang Capaian Pembelajaran pada
+Pendidikan Anak Usia Dini, Jenjang Pendidikan Dasar, dan Jenjang
+Pendidikan Menengah pada Kurikulum Merdeka. Jakarta: Kementerian
+Pendidikan, Kebudayaan, Riset, dan Teknologi.
+Hero Time Manufacturing (2023) Board Game Manufacturing Costs and Profit
+Margins: A Guide for Indie Publishers. Tersedia di: https://herotime1.com.
+
+Hsu, T.C. et al. (2023) 'The effectiveness of augmented reality in unplugged coding
+education: Reducing cognitive load and enhancing motivation', Computers &
+Education, 185, hal. 104523.
+Kementerian Komunikasi dan Informatika (Kominfo) (2023) Peta Jalan Indonesia
+Digital 2021-2024: Strategi Pemenuhan 9 Juta Talenta Digital. Jakarta:
+Kemenkominfo.
+Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi (Kemendikbudristek)
+(2023) Rilis Hasil PISA 2022: Peringkat Indonesia Naik di Tengah Penurunan
+Skor Global. Jakarta: Biro Kerja Sama dan Hubungan Masyarakat.
+Koding Akademi (2023) Informasi Biaya Kursus Koding & Robotik Anak di
+Indonesia. Tersedia di: https://kodingakademi.id.
+Legowo, Y.A.S. (2022) 'Permainan Sebagai Instrumen Evaluasi: Studi Gamifikasi
+pada Pendidikan Dasar', Journal of Islamic Primary Education, 3(1), hal.
+13-30.
+OECD (2023) PISA 2022 Results (Volume I): The State of Learning and Equity in
+Education.
+Paris:
+OECD
+Publishing.
+Tersedia
+di:
+https://doi.org/10.1787/53f23881-en.
+Startup Financial Projection (2023) Key Financial KPIs for Educational Board
+Games. Tersedia di: https://startupfinancialprojection.com.
+Threekunprapa, A. dan Yasri, P. (2021) 'The role of augmented reality-based
+unplugged computer programming approach in the effectiveness of
+computational thinking', International Journal of Mobile Learning and
+Organisation, 15(3), hal. 233-250.
+United Nations (2015) Sustainable Development Goals: Goal 4 Quality Education.
+New York: UN Department of Economic and Social Affairs.
+
+https://drive.google.com/drive/folders/1RWv0KtJLj0o6mKOJ9R08f5Lh2OTkzl
+NX?usp=sharing
+
+
